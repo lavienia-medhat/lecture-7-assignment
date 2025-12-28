@@ -1,0 +1,201 @@
+.nav1{
+    background-color: rgb(252, 165, 4);
+    height: 25px;
+   } 
+.div1{
+   display: flex;
+   gap: 11px;
+   justify-content: right;
+   margin-right: 50px;
+}
+.nav1p1{
+    color: rgba(255, 255, 255, 0.694);
+    font-size: 8px;
+   
+}
+.nav1p2{
+    color: white;
+    font-size: 8px;
+}
+.nav2{
+    height: 60px;
+    background-color: white;
+    display: flex;
+    gap: 250px;
+}
+.ul1{
+    display: flex;
+    margin-top: 37px;
+    gap: 35px;
+    list-style: none;
+    font-size: large;
+}
+.h11{
+    margin-left: 28px;
+   color: rgb(252, 165, 4) ;
+   font-style: italic;
+}
+a{
+    color:rgb(252, 165, 4) ;
+    text-decoration: none;
+}
+.nav2button{
+    background-color: rgb(252, 165, 4); 
+    color: white;
+    margin-top: 25px;
+    margin-left: 100px;
+    border-radius: 20px;
+    border: solid 1px rgb(252, 165, 4)   ;
+    padding-inline: 37px;
+    padding-block: 1px;
+    font-size: small;
+}
+#home{
+    background-image: url("./Assets/epub_Linkedin-Office-02_webp.webp");
+    height: 585px;
+    color: white;
+    text-align: center;
+    margin-top: 25px;
+}
+.div4{
+    padding-top: 165px;
+}
+.layer{
+    background-color: rgba(0, 0, 0, 0.619);
+    overflow: hidden;
+    height: 585px;
+}
+.homebutton{
+    background-color: rgb(252, 165, 4); 
+    color: white;
+    border-radius: 20px;
+    border: solid 1px rgb(252, 165, 4) ;
+    padding-block: 9px;
+    padding-inline: 30px;
+    margin-top: 13px;
+}
+
+#service{
+    background-color: rgba(5, 210, 207, 0.781);
+    margin-top: 15px;
+    font-size: large;
+}
+.div5{
+    display: flex;
+    text-align: left;
+    margin-left: 140px;
+    color: white;
+
+}
+.img5{
+    height: 580px;
+    margin-left: 170px;
+    width: 590px;
+}
+.div9{
+    margin-top: 100px;
+    font-size: medium;
+}
+.button5{
+    background-color: rgb(86, 191, 207);
+    color: white;
+    border-radius: 20px;
+    border: solid 1px rgb(86, 191, 207);
+    padding-block: 5px;
+    padding-inline: 25px;
+    font-size: medium;
+    margin-top: 30px;
+    
+}
+.inner5{
+    display: flex;
+    gap: 70px;
+    margin-left: 10px;
+}
+
+
+#about{
+    margin-top: 15px;
+    background-color: rgb(83, 154, 61);
+    display: flex;
+    overflow: hidden;
+    color: white;
+    font-size: large;
+}
+.img6{
+    height: 580px;
+     width: 630px;
+}
+.div7{
+    margin-left: 90px;
+    margin-top: 100px;
+    
+}
+.button7{
+   background-color: rgb(45, 86, 32);
+    color: white;
+    border-radius: 20px;
+    border: solid 1px rgb(83, 154, 61);
+    padding-block: 7px;
+    padding-inline: 25px;
+    font-size: medium;
+    margin-top: 30px;
+}
+.inner7{
+    display: flex;
+    gap: 70px;
+    margin-left: 10px;
+    margin-top: 40px;
+}
+.div12{
+    background-image: url("./Assets/Zoom-ready-home-office-backgrounds-by-Decorilla-1024x574.webp");
+    height: 250px;
+    text-align: center;
+    padding-top: 1px;
+    color: white;
+    margin-top: 11px;
+}
+.layer2{
+    background-color: rgba(0, 0, 0, 0.6);
+    overflow: hidden;
+    height: 250px;
+}
+.button12{
+    background-color:  rgb(154, 80, 61);
+    color: white;
+    border-radius: 20px;
+    border: solid 1px rgb(154, 80, 61);
+    padding-block: 7px;
+    padding-inline: 25px;
+    font-size: medium;
+}
+.aaa{
+    list-style: none;
+}
+.parentdiv{
+    display: flex;
+    margin-top: 40px;
+    justify-content: space-evenly;
+}
+.child2{
+    display: flex;
+    gap: 30px;
+    margin-top: 25px;
+}
+.child5{
+    margin-top: 20px;
+}
+.button66{
+    background-color:  rgb(154, 80, 61);
+    color: white;
+    border-radius: 20px;
+    border: solid 1px rgb(154, 80, 61);
+    padding-block: 5px;
+    padding-inline: 90px;
+    font-size: small;
+    margin-top: 10px;
+}
+.h13{
+    margin-top: 30px;
+}
+
